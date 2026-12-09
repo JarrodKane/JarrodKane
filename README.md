@@ -5,9 +5,14 @@
 
 <br />
 
-Hi, I'm Jarrod, a Developer 🚀 from Australia.
+Hi, I'm Jarrod, a Comedian and Developer 🚀 from Australia.
+Comedy
+- [The Mic list, comedy gigs around the world](https://www.themiclist.com/)
+- [Underground Comedy Live](https://www.undergroundcomedy.live/)
+- [Melbourne Comedy Club](https://www.melbournecomedyclub.com.au/)
+
+Tech
 - 📝[LinkedIn JarrodKane](https://www.linkedin.com/in/jarrodkane/)
-- 🎥[Tech Youtube](https://www.youtube.com/channel/UCwBJ5gLp3trHUDtDjZvQH2Q)
 
 
 
